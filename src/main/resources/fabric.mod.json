@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "explicitping",
+	"version": "${version}",
+	"name": "Explicit Player List Ping",
+	"description": "Each player's ping in the Player List is shown as a number instead of an icon.",
+	"authors": [
+		"xX_Alberto_Xx"
+	],
+	"license": "GPL-3.0-only",
+	"icon": "assets/explicitping/icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "explicitping.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"java": ">=21"
+	}
+}
