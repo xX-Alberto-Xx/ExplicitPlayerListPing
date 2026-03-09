@@ -7,6 +7,11 @@
 	"authors": [
 		"xX_Alberto_Xx"
 	],
+	"contact": {
+		"homepage": "https://github.com/xX-Alberto-Xx/ExplicitPlayerListPing",
+		"sources": "https://github.com/xX-Alberto-Xx/ExplicitPlayerListPing",
+		"issues": "https://github.com/xX-Alberto-Xx/ExplicitPlayerListPing/issues"
+	},
 	"license": "GPL-3.0-only",
 	"icon": "assets/explicitping/icon.png",
 	"environment": "client",
