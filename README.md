@@ -38,7 +38,7 @@ None. Otherwise this wouldn't be a simple mod!
 
 ## TODOs :clipboard:
 
-- Add exceptions from CubeKrowd's new minigames player list
+None. (For now!)
 
 [^1]: Usually every 15 or 30 seconds
 [^2]: Source: [Clientbound Keep Alive (play) in Java Edition protocol/Packets](https://minecraft.wiki/w/Java_Edition_protocol/Packets#Clientbound_Keep_Alive_(play))

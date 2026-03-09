@@ -50,7 +50,8 @@ public class PlayerListPingMixin {
     uuidAtTime("baddf21e-1f5a-4df3-8ecf-cd960ca4c09b", 1705156582512L), // AnderBT: Players icon
     uuidAtTime("50c8510b-5ea0-4d60-be9a-7d542d6cd156", 1706001067901L), // MHF_ArrowRight: Right arrow on wooden background
     uuidAtTime("05e4973e-99d9-44f6-b736-67e1337bcb39", 1759702578555L), // Mine_Skin: Wood
-    uuidAtTime("11349011-57e1-4c84-915a-3c0f73dfc345", 1760386773979L)  // Zoleeey: Right arrow on wooden background
+    uuidAtTime("11349011-57e1-4c84-915a-3c0f73dfc345", 1760386773979L), // Zoleeey: Right arrow on wooden background
+    uuidAtTime("da05cd79-fdb7-402e-a7c6-33ccdff3028c", 1765041675365L)  // Fernand0al0ns0: Right arrow on gray background
   );
   @Unique
   private static final Gson GSON = new GsonBuilder().registerTypeAdapter(UUID.class, new UUIDTypeAdapter()).create();
