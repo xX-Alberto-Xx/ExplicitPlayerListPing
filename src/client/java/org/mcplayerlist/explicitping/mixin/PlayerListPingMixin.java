@@ -122,7 +122,7 @@ public class PlayerListPingMixin {
 
   @Unique
   private boolean shouldShowPing(PlayerListEntry entry) {
-    Property textures = this.client.getSessionService().getPackedTextures(entry.getProfile());
+    Property textures = this.client.getApiServices().sessionService().getPackedTextures(entry.getProfile());
     if (textures == null) return true;
 
     try {

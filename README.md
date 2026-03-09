@@ -38,7 +38,6 @@ None. Otherwise this wouldn't be a simple mod!
 
 ## TODOs :clipboard:
 
-- Update to Minecraft 1.21.10
 - Add exceptions from CubeKrowd's new minigames player list
 
 [^1]: Usually every 15 or 30 seconds
